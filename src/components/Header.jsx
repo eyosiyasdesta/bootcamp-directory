@@ -1,7 +1,7 @@
 function Header({ total, courseCount }) {
   return (
     <header className="header">
-      <p className="eyebrow">COHORT 2026 // PASS PORTAL</p>
+      <p className="eyebrow">CSEC - 2026 dev-bootcamp portal</p>
       <h1>
         Bootcamp <span>Directory</span>
       </h1>

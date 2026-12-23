@@ -4,9 +4,10 @@ import Header from "./components/Header";
 import SearchBar from "./components/SearchBar";
 import CourseFilter from "./components/CourseFilter";
 import StudentList from "./components/StudentList";
+import AddStudentForm from "./components/AddStudentForm";
 
 function App() {
-  const [students] = useState(studentsData);
+  const [students, setStudents] = useState(studentsData);
   const [search, setSearch] = useState("");
   const [activeCourse, setActiveCourse] = useState("All");
 
@@ -19,11 +20,20 @@ function App() {
       (s.name.toLowerCase().includes(query) ||
         s.course.toLowerCase().includes(query)),
   );
-
+  const addStudent = (s) => {
+    setStudents((prev) => [
+      { ...s, id: Date.now(), studentId: `BC-${1001 + prev.length}` },
+      ...prev,
+    ]);
+  };
   return (
     <div className="app">
       <Header total={students.length} courseCount={courses.length - 1} />
       <SearchBar search={search} onSearchChange={setSearch} />
+      <AddStudentForm onAdd={addStudent} />
+      <p className="count">
+        Showing {filteredStudents.length} of {students.length} students
+      </p>
       <CourseFilter
         courses={courses}
         active={activeCourse}

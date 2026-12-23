@@ -1,0 +1,58 @@
+export const studentsData = [
+  {
+    id: 1,
+    name: "Abel Tesfaye",
+    email: "abel.tesfaye@example.com",
+    course: "Full-Stack Web Development",
+    studentId: "BC-1001",
+  },
+  {
+    id: 2,
+    name: "Hana Girma",
+    email: "hana.girma@example.com",
+    course: "UI/UX Design",
+    studentId: "BC-1002",
+  },
+  {
+    id: 3,
+    name: "Samuel Bekele",
+    email: "samuel.bekele@example.com",
+    course: "Data Science",
+    studentId: "BC-1003",
+  },
+  {
+    id: 4,
+    name: "Meron Alemu",
+    email: "meron.alemu@example.com",
+    course: "Mobile App Development",
+    studentId: "BC-1004",
+  },
+  {
+    id: 5,
+    name: "Dawit Haile",
+    email: "dawit.haile@example.com",
+    course: "Cybersecurity",
+    studentId: "BC-1005",
+  },
+  {
+    id: 6,
+    name: "Selam Tadesse",
+    email: "selam.tadesse@example.com",
+    course: "Full-Stack Web Development",
+    studentId: "BC-1006",
+  },
+  {
+    id: 7,
+    name: "Yonas Kebede",
+    email: "yonas.kebede@example.com",
+    course: "Cloud Computing",
+    studentId: "BC-1007",
+  },
+  {
+    id: 8,
+    name: "Liya Mekonnen",
+    email: "liya.mekonnen@example.com",
+    course: "Data Science",
+    studentId: "BC-1008",
+  },
+];

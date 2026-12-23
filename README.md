@@ -2,7 +2,7 @@
 
 A React student directory for the CSEC Dev Bootcamp, built with reusable components, props, and `useState`.
 
-**Live demo:** [(https://bootcamp-directory-delta.vercel.app/)]
+**Live demo:** https://bootcamp-directory-delta.vercel.app/
 
 ## Features
 
